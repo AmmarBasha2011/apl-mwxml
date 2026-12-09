@@ -1,20 +1,20 @@
 {
-  "name": "mwxml",
-  "package": "mwxml",
-  "version": "1.0.0",
-  "title": "مكتبة mwxml — مكتبة mwxml للغة APL للغة APL",
-  "description": "مكتبة mwxml للغة APL. كلمات عربية للغة APL تلف حزمة mwxml.",
-  "entry": "mwxml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mwxml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mwxml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mwxml"
+ "name": "mwxml",
+ "package": "mwxml",
+ "version": "1.0.0",
+ "title": "مكتبة mwxml للغة APL",
+ "description": "مكتبة mwxml للغة APL. كلمات عربية للغة APL تلف حزمة mwxml.",
+ "entry": "mwxml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mwxml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mwxml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mwxml"
 }
