@@ -3,7 +3,7 @@
  "package": "mwxml",
  "version": "1.0.0",
  "title": "مكتبة mwxml للغة APL",
- "description": "مكتبة mwxml للغة APL. كلمات عربية للغة APL تلف حزمة mwxml.",
+ "description": "معالجة تفريغات XML من MediaWiki بأسماء عربية: الصفحات ومراجعاتها.",
  "entry": "mwxml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
